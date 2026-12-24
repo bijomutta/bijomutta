@@ -15,6 +15,7 @@ I have 7+ years of hands-on IT experience, including about five years leading a 
 | Project | What it does | Status |
 |---|---|---|
 | [helpdesk-copilot](https://github.com/bijomutta/helpdesk-copilot) | Health check scripts for service desks: Bash for macOS and Linux, PowerShell for Windows. Saves a report to attach to the ticket. | Tested on real Mac, Windows and Linux with GitHub Actions |
+| [it-security-audit](https://github.com/bijomutta/it-security-audit) | Basic security audit scripts for service desks on Mac, Windows and Linux: firewall, disk encryption, admin accounts, updates, screen lock and remote access. | Tested on real Mac, Windows and Linux with GitHub Actions |
 | ICS and OPC UA vulnerability research | Python software that collected NIST NVD vulnerability data, classified it and mapped it to MITRE ATT&CK (York University, 2023). | Completed |
 | cve-risk-mapper | Looks up public vulnerability data, breaks down CVSS scores and maps issues to MITRE ATT&CK. | Coming soon |
 
