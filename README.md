@@ -25,5 +25,5 @@ Windows, Linux and macOS support · Networking (TCP/IP, DNS, DHCP, Wi-Fi) · Act
 ## Certifications and training
 
 - Certified: CEH v10 (EC-Council, 2020) · Linux Certified Master (GAQM, 2020)
-- Expired: CompTIA Security+ (2019 to 2022) · CompTIA Network+ (2018 to 2022) · Cisco CCNP Security Core, SCOR (2020 to 2023) · Cisco CCNA (2017 to 2020) · Microsoft Azure Administrator (2021 to 2023) · EC-Council Certified SOC Analyst (2020 to 2023)
+- Expired: CompTIA Security+ (2019 to 2022) · CompTIA Network+ (2018 to 2022) · Cisco CCNP Security Core, SCOR (2020 to 2023) · Cisco CCNA (2017 to 2020) · Microsoft Azure Administrator, AZ-104 (2021 to 2023) · EC-Council Certified SOC Analyst (2020 to 2023)
 - Courses: ITIL 4 Foundation (LinkedIn Learning) · ISO 27001:2022 Cybersecurity (PMI) · Cybersecurity in ICS (ISC2) · Prompt Engineering for ChatGPT (Vanderbilt University)
