@@ -1,3 +1,5 @@
+<img src="assets/header.png" alt="Bijo Joseph: IT support that gets people back to work" width="100%">
+
 # Bijo Joseph
 
 IT Support Specialist | Security Foundations | Daily AI Automation | Python, Bash and PowerShell Scripting
@@ -6,18 +8,40 @@ Ajax, Ontario. Open to IT support (L1 and L2), customer care and entry-level sec
 
 [iambijo.ca](https://iambijo.ca) · [LinkedIn](https://www.linkedin.com/in/bijomutta) · [hello@iambijo.ca](mailto:hello@iambijo.ca)
 
+**Think I am a good fit?** [Check me against your job posting](https://iambijo.ca/#contact), then contact me.
+
 ## About me
 
 I have 7+ years of hands-on IT experience, including about five years leading a technical support team. Support is the work I enjoy most: getting people back to work quickly and finding the real cause of a problem. Security is part of how I do that every day.
 
 ## Projects
 
-| Project | What it does | Status |
-|---|---|---|
-| [helpdesk-copilot](https://github.com/bijomutta/helpdesk-copilot) | Health check scripts for service desks: Bash for macOS and Linux, PowerShell for Windows. Saves a report to attach to the ticket. | Tested on real Mac, Windows and Linux with GitHub Actions |
-| [it-security-audit](https://github.com/bijomutta/it-security-audit) | Basic security audit scripts for service desks on Mac, Windows and Linux: firewall, disk encryption, admin accounts, updates, screen lock and remote access. | Tested on real Mac, Windows and Linux with GitHub Actions |
-| ICS and OPC UA vulnerability research | Python software that collected NIST NVD vulnerability data, classified it and mapped it to MITRE ATT&CK (York University, 2023). | Completed |
-| cve-risk-mapper | Looks up public vulnerability data, breaks down CVSS scores and maps issues to MITRE ATT&CK. | Coming soon |
+Every change is tested on real Mac, Windows and Linux machines with GitHub Actions. The pictures are real reports from those runs.
+
+### [it-security-audit](https://github.com/bijomutta/it-security-audit)
+
+Security audit scripts a support technician can run in under a minute. They check the firewall, disk encryption, admin accounts, updates, screen lock and remote access, then save a report for the ticket.
+
+| | Mac | Windows | Linux |
+|---|---|---|---|
+| **Runs on** | macOS 10.7 (Lion) to the newest | Windows 7 to Windows 11 | Ubuntu, Debian, Mint, Fedora, RHEL |
+| **Tested on** | macOS 26.7 | Windows Server 2025 | Ubuntu 26.04 |
+| **Report** | <img src="assets/audit-mac.webp" alt="Mac security audit report" width="260"> | <img src="assets/audit-windows.webp" alt="Windows security audit report" width="260"> | <img src="assets/audit-linux.webp" alt="Linux security audit report" width="260"> |
+
+### [helpdesk-copilot](https://github.com/bijomutta/helpdesk-copilot)
+
+Health check scripts for service desks: system, memory, disk, battery and network in one report to attach to the ticket.
+
+| | Mac | Windows | Linux |
+|---|---|---|---|
+| **Runs on** | Bash, built-in tools only | PowerShell, built-in tools only | Bash, built-in tools only |
+| **Tested on** | macOS 26.7 | Windows Server 2025 | Ubuntu 24.04 |
+| **Report** | <img src="assets/health-mac.webp" alt="Mac health check report" width="260"> | <img src="assets/health-windows.webp" alt="Windows health check report" width="260"> | <img src="assets/health-linux.webp" alt="Linux health check report" width="260"> |
+
+### More
+
+- **ICS and OPC UA vulnerability research:** Python software that collected NIST NVD vulnerability data, classified it and mapped it to MITRE ATT&CK (York University, 2023).
+- **cve-risk-mapper:** looks up public vulnerability data, breaks down CVSS scores and maps issues to MITRE ATT&CK. In progress.
 
 ## Skills
 
