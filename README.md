@@ -4,7 +4,7 @@
 
 IT Support Specialist | Security Foundations | Daily AI Automation | Python, Bash and PowerShell Scripting
 
-Ajax, Ontario. Open to IT support (L1 and L2), customer care and entry-level security roles, on-site in the GTA, hybrid or remote.
+Ajax, Ontario. Open to AI automation analyst, L1/L2 IT support and service desk, IAM or SOC analyst, and IT or systems analyst roles, on-site in the GTA, hybrid or remote.
 
 [iambijo.ca](https://iambijo.ca) · [LinkedIn](https://www.linkedin.com/in/bijomutta) · [hello@iambijo.ca](mailto:hello@iambijo.ca)
 
@@ -37,6 +37,10 @@ Health check scripts for service desks: system, memory, disk, battery and networ
 | **Runs on** | Bash, built-in tools only | PowerShell, built-in tools only | Bash, built-in tools only |
 | **Tested on** | macOS 26.7 | Windows Server 2025 | Ubuntu 24.04 |
 | **Report** | <img src="assets/health-mac.webp" alt="Mac health check report" width="260"> | <img src="assets/health-windows.webp" alt="Windows health check report" width="260"> | <img src="assets/health-linux.webp" alt="Linux health check report" width="260"> |
+
+### [Applied AI Automation & Analytics](https://github.com/bijomutta/applied-ai-automation-analytics) (in progress)
+
+Hands-on project building AI workflow automations and data dashboards with n8n, Docker, Supabase (PostgreSQL), AI APIs, SQL and Looker Studio. Started December 2026.
 
 ### More
 
